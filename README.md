@@ -8,7 +8,7 @@
 
 ### Languages and Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,xcode,apple,swift,flutter,dart,vscode,java,spring,python,react,github&perline=13" />
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,swift,flutter,dart,vscode,java,spring,python,react,github&perline=13" />
 </p>
 
 ### Currently using
