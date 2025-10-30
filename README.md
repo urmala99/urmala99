@@ -13,7 +13,7 @@
 
 ### Currently using
 <p>
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,xcode,apple,swift,flutter,dart,vscode,java,spring,python,react,github" />
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,swift,vscode,java,spring,react,github" />
 </p>
 
 ### Connect with me
