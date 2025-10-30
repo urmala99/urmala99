@@ -1,16 +1,24 @@
-## Hi there 👋
+<h1>Hi there, I'm Miika 👋</h1>
 
-<!--
-**urmala99/urmala99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🧑‍💻 Software Developer
+- 🎓 Bachelor of Engineering
+- 📍 Oulu, Finland
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages and Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,xcode,apple,swift,flutter,dart,vscode,java,spring,python,react,github&perline=13" />
+</p>
+
+### Currently using
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,xcode,apple,swift,flutter,dart,vscode,java,spring,python,react,github" />
+</p>
+
+### Connect with me
+<p>
+  <a href="[https://www.linkedin.com/in/your-handle/](https://www.linkedin.com/in/miika-urmala-70a34b253/)">
+    <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />
+  </a>
+</p>
